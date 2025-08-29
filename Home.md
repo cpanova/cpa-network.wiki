@@ -11,3 +11,7 @@
 
 *   **Offer Report**
     ![Offer Report Page](https://drive.google.com/uc?export=view&id=1GHZGLSGpMw8DY8SqxR_oP_NfNbCeGlBs)
+
+## API Spec
+
+[![](https://drive.google.com/uc?export=view&id=1PQxLndC4ZJ1YYUqUsoCc5pLq-r9e1hxd)](https://cpanova.github.io/cpa-network/index.html)
